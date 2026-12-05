@@ -309,7 +309,7 @@ const Homepage = () => {
                 type="button"
                 onClick={() => {
                   if (selectedSpaceType === 'Coworking Spaces') {
-                    navigate(`/coworking/${slugify(selectedCityName)}`);
+                    navigate(`/coworking/${slugify(selectedCityName)}`);b
                   } else {
                     selectCityAndOpenPopup(availableCities.find((city) => city.name === selectedCityName), true);
                   }
