@@ -3,6 +3,20 @@
 // Used by Section.jsx (top cities grid, Virtual Office enquiry card)
 // ============================================================================
 import { cityNames as homepageAreas } from '../home/homedata.js';
+// Section images, stored locally in ./images (downloaded from Unsplash).
+import listPropertyPreviewImage from './images/list-property-preview.webp';
+import coworkingSpacesCardImage from './images/coworking-spaces-card.webp';
+import virtualOfficesCardImage from './images/virtual-offices-card.webp';
+import reviewAvatar1 from './images/review-avatar-1.webp';
+import reviewAvatar2 from './images/review-avatar-2.webp';
+import reviewAvatar3 from './images/review-avatar-3.webp';
+import reviewAvatar4 from './images/review-avatar-4.webp';
+import reviewAvatar5 from './images/review-avatar-5.webp';
+import reviewAvatar6 from './images/review-avatar-6.webp';
+import reviewAvatar7 from './images/review-avatar-7.webp';
+import reviewAvatar8 from './images/review-avatar-8.webp';
+import reviewAvatar9 from './images/review-avatar-9.webp';
+import reviewAvatar10 from './images/review-avatar-10.webp';
 
 export const cityNames = [
   { name: "Business Bay" },
@@ -90,7 +104,7 @@ export const homePromotionalData = {
       line1: 'Your Space',
       line2: 'Here'
     },
-    previewImage: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80',
+    previewImage: listPropertyPreviewImage,
     perks: [
       {
         id: 'enquiries',
@@ -125,7 +139,7 @@ export const homePromotionalData = {
       id: 'coworking-spaces',
       titlePart1: 'Coworking',
       titlePart2: 'Spaces',
-      image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80',
+      image: coworkingSpacesCardImage,
       type: 'Coworking Spaces'
     }
   ],
@@ -136,7 +150,7 @@ export const homePromotionalData = {
       id: 'virtual-offices',
       titlePart1: 'Virtual',
       titlePart2: 'Offices',
-      image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80',
+      image: virtualOfficesCardImage,
       type: 'Virtual Office Space'
     }
   ]
@@ -267,7 +281,7 @@ export const customerReviewsData = {
       name: "Aisha Al Mansoori",
       role: "Founder, Digispark Media",
       city: "Business Bay",
-      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&h=200&q=80",
+      avatar: reviewAvatar1,
       rating: 5,
       date: "2 weeks ago",
       spaceType: "Dedicated Desk",
@@ -278,7 +292,7 @@ export const customerReviewsData = {
       name: "Omar Haddad",
       role: "Senior Engineering Manager",
       city: "Dubai Internet City",
-      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&h=200&q=80",
+      avatar: reviewAvatar2,
       rating: 5,
       date: "1 month ago",
       spaceType: "Private Cabin",
@@ -289,7 +303,7 @@ export const customerReviewsData = {
       name: "Priya Nair",
       role: "Independent UI/UX Designer",
       city: "Dubai Marina",
-      avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&h=200&q=80",
+      avatar: reviewAvatar3,
       rating: 5,
       date: "3 weeks ago",
       spaceType: "Flexible Desk",
@@ -300,7 +314,7 @@ export const customerReviewsData = {
       name: "James Carter",
       role: "Co-Founder, FinEdge Solutions",
       city: "DIFC",
-      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&h=200&q=80",
+      avatar: reviewAvatar4,
       rating: 5,
       date: "1 month ago",
       spaceType: "Virtual Office",
@@ -311,7 +325,7 @@ export const customerReviewsData = {
       name: "Fatima Khan",
       role: "Operations Lead, CloudSphere",
       city: "Jumeirah Lake Towers",
-      avatar: "https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?auto=format&fit=crop&w=200&h=200&q=80",
+      avatar: reviewAvatar5,
       rating: 5,
       date: "Just now",
       spaceType: "Dedicated Desk",
@@ -322,7 +336,7 @@ export const customerReviewsData = {
       name: "Arjun Mehta",
       role: "Remote Software Architect",
       city: "Silicon Oasis",
-      avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&h=200&q=80",
+      avatar: reviewAvatar6,
       rating: 5,
       date: "2 months ago",
       spaceType: "Coworking Space",
@@ -333,7 +347,7 @@ export const customerReviewsData = {
       name: "Layla Hassan",
       role: "Marketing Director, BrandWave",
       city: "Media City",
-      avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&h=200&q=80",
+      avatar: reviewAvatar7,
       rating: 5,
       date: "3 weeks ago",
       spaceType: "Team Suite",
@@ -344,7 +358,7 @@ export const customerReviewsData = {
       name: "Daniel Fischer",
       role: "Product Strategist, AppVibe",
       city: "Downtown Dubai",
-      avatar: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&h=200&q=80",
+      avatar: reviewAvatar8,
       rating: 5,
       date: "1 month ago",
       spaceType: "Flexi Pass",
@@ -355,7 +369,7 @@ export const customerReviewsData = {
       name: "Noor Al Suwaidi",
       role: "HR Consultant & Corporate Trainer",
       city: "Sheikh Zayed Road",
-      avatar: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=200&h=200&q=80",
+      avatar: reviewAvatar9,
       rating: 5,
       date: "2 weeks ago",
       spaceType: "Meeting Rooms",
@@ -366,7 +380,7 @@ export const customerReviewsData = {
       name: "Rashid Al Falasi",
       role: "Founder, SolarTech Innovations",
       city: "Meydan",
-      avatar: "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=200&h=200&q=80",
+      avatar: reviewAvatar10,
       rating: 5,
       date: "5 days ago",
       spaceType: "Private Office",
