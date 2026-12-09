@@ -14,6 +14,16 @@ import JumeirahLakeTowersPage from './pages/jumeirah-lake-towers/JumeirahLakeTow
 import { allJumeirahLakeTowersOfficeCards } from './pages/jumeirah-lake-towers/jumeirahLakeTowersData';
 import DubaiMarinaPage from './pages/dubai-marina/DubaiMarina';
 import { allDubaiMarinaOfficeCards } from './pages/dubai-marina/dubaiMarinaData';
+import InternetCityPage from './pages/internet-city/InternetCity';
+import { allInternetCityOfficeCards } from './pages/internet-city/internetCityData';
+import SheikhZayedRoadPage from './pages/sheikh-zayed-road/SheikhZayedRoad';
+import { allSheikhZayedRoadOfficeCards } from './pages/sheikh-zayed-road/sheikhZayedRoadData';
+import BurDubaiPage from './pages/bur-dubai/BurDubai';
+import { allBurDubaiOfficeCards } from './pages/bur-dubai/burDubaiData';
+import AlBarshaPage from './pages/al-barsha/AlBarsha';
+import { allAlBarshaOfficeCards } from './pages/al-barsha/alBarshaData';
+import DeiraPage from './pages/deira/Deira';
+import { allDeiraOfficeCards } from './pages/deira/deiraData';
 import MediaCityPage from './pages/media-city/MediaCity';
 import { allMediaCityOfficeCards } from './pages/media-city/mediaCityData';
 
@@ -57,6 +67,31 @@ const CITY_PAGES = {
     city: 'Dubai Marina and JBR, Dubai',
     highlights: 'Marina Plaza, Al Habtoor Business Tower',
     cards: allDubaiMarinaOfficeCards,
+  },
+  '/coworking/internet-city': {
+    city: 'Dubai Internet City',
+    highlights: 'in5 Tech, Innovation Hub',
+    cards: allInternetCityOfficeCards,
+  },
+  '/coworking/sheikh-zayed-road': {
+    city: 'Sheikh Zayed Road, Dubai',
+    highlights: 'Dubai World Trade Centre, One Central',
+    cards: allSheikhZayedRoadOfficeCards,
+  },
+  '/coworking/bur-dubai': {
+    city: 'Bur Dubai',
+    highlights: 'Burjuman, Oud Metha',
+    cards: allBurDubaiOfficeCards,
+  },
+  '/coworking/al-barsha': {
+    city: 'Al Barsha, Dubai',
+    highlights: 'Barsha Heights, Mall of the Emirates',
+    cards: allAlBarshaOfficeCards,
+  },
+  '/coworking/deira': {
+    city: 'Deira, Dubai',
+    highlights: 'Port Saeed, Al Garhoud',
+    cards: allDeiraOfficeCards,
   },
   '/coworking/media-city': {
     city: 'Dubai Media City',
@@ -151,7 +186,12 @@ const App = () => {
           <Route path="/coworking/difc" element={<DifcPage />} />
           <Route path="/coworking/jumeirah-lake-towers" element={<JumeirahLakeTowersPage />} />
           <Route path="/coworking/dubai-marina" element={<DubaiMarinaPage />} />
+          <Route path="/coworking/internet-city" element={<InternetCityPage />} />
           <Route path="/coworking/media-city" element={<MediaCityPage />} />
+          <Route path="/coworking/sheikh-zayed-road" element={<SheikhZayedRoadPage />} />
+          <Route path="/coworking/deira" element={<DeiraPage />} />
+          <Route path="/coworking/bur-dubai" element={<BurDubaiPage />} />
+          <Route path="/coworking/al-barsha" element={<AlBarshaPage />} />
           {/* Other city pages and virtual-office pages are not built yet: send them to the home page. */}
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
