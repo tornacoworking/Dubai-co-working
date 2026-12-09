@@ -4,7 +4,7 @@ import expertImg from '../assets/expert.jpg';
 import { enquiryFormConfig } from '../home/homedata.js';
 
 const POINTS = ['Customized Workspaces', 'Prime Locations', 'Free Guided Tours', 'Flexible Terms'];
-const COMPANIES = ['INOX', 'Kotak', 'Razorpay', 'doubtnut', 'CREDABLE', 'AccioJob', 'Purplle', 'Classplus', 'Hector'];
+const WORKSPACES = ['Hot Desk', 'Day Pass', 'Dedicated Desk', 'Private Office', 'Meeting Room', 'Virtual Office', 'Team Suite', 'Event Space', 'Ejari'];
 const SPACE_TYPES = ['Hot Desk', 'Dedicated Desk', 'Private Cabin', 'Virtual Office'];
 const SEAT_OPTIONS = ['1 - 5 Seats', '6 - 15 Seats', '16 - 50 Seats', '50 - 100 Seats', '100+ Seats'];
 
@@ -45,7 +45,7 @@ const QuoteModal = ({ space, onClose }) => {
     e.preventDefault();
     const next = {};
     if (!formData.name.trim()) next.name = 'This field can not be blank.';
-    if (!/^\d{10}$/.test(formData.phone)) next.phone = 'Enter a valid 10 digit mobile number.';
+    if (!/^0?5\d{8}$/.test(formData.phone)) next.phone = 'Enter a valid UAE mobile number, e.g. 5XXXXXXXX.';
     if (formData.email.trim() && !/^\S+@\S+\.\S+$/.test(formData.email.trim())) next.email = 'Enter a valid email address.';
     if (!formData.type) next.type = 'Select a type.';
     if (!formData.seats) next.seats = 'Select seats.';
@@ -87,7 +87,7 @@ const QuoteModal = ({ space, onClose }) => {
           </svg>
         </button>
 
-        {/* Left: pitch + trusted companies */}
+        {/* Left: pitch + workspace options */}
         <div className="bg-gradient-to-br from-orange-50 via-amber-50 to-sky-50 p-6 sm:p-8 flex flex-col gap-6">
           <div>
             <h2 className="text-lg sm:text-xl font-bold text-slate-900">Find Your Perfect Office Now!</h2>
@@ -107,9 +107,9 @@ const QuoteModal = ({ space, onClose }) => {
           </div>
 
           <div>
-            <h3 className="text-base font-bold text-slate-900">Trusted by top companies</h3>
+            <h3 className="text-base font-bold text-slate-900">Workspace options</h3>
             <div className="grid grid-cols-3 gap-2 mt-3">
-              {COMPANIES.map((c) => (
+              {WORKSPACES.map((c) => (
                 <div key={c} className="bg-white/80 border border-white rounded-lg h-10 flex items-center justify-center text-[12px] font-bold text-slate-600 tracking-tight">
                   {c}
                 </div>
@@ -185,7 +185,7 @@ const QuoteModal = ({ space, onClose }) => {
           )}
 
           <div className="flex items-center gap-3 mt-5">
-            <img src={expertImg} alt="MyCoworking space expert" className="w-14 h-14 rounded-full object-cover object-top shrink-0 border border-slate-200" />
+            <img src={expertImg} alt="DubaiCoworking space expert" className="w-14 h-14 rounded-full object-cover object-top shrink-0 border border-slate-200" />
             <div className="flex flex-col min-w-0">
               <span className="text-xs sm:text-sm text-slate-600 font-medium">Speak To our space expert</span>
               <a href="tel:+97140000000" className="text-sm font-bold text-slate-900 hover:text-orange-600">+971 4 000 0000</a>
